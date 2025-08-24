@@ -1,8 +1,8 @@
 
 #jmjkmklm,klEjemplo simple en Python
-#sergio esta bravo 
+#te quiero profe
 def saludar (nombre):
-#holis
+#holis soy power ranger
 **Función que saluda al usuario**
 
 return f"¡Hola, (nombre)! Bienvenido al mundo de Python."
